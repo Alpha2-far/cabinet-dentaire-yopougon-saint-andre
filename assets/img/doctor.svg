@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 720" role="img" aria-labelledby="title desc">
+  <title id="title">Equipe dentaire Saint André</title>
+  <desc id="desc">Illustration professionnelle d'une équipe de soins dentaires dans une clinique moderne.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" x2="1" y1="0" y2="1"><stop stop-color="#edf3ff"/><stop offset="1" stop-color="#fff7ee"/></linearGradient>
+    <linearGradient id="coat" x1="0" x2="1"><stop stop-color="#fff"/><stop offset="1" stop-color="#edf4ff"/></linearGradient>
+  </defs>
+  <rect width="560" height="720" rx="34" fill="url(#bg)"/>
+  <circle cx="420" cy="108" r="54" fill="#102eb5" opacity=".12"/>
+  <circle cx="116" cy="600" r="78" fill="#ff8500" opacity=".13"/>
+  <g transform="translate(70 86)">
+    <circle cx="160" cy="104" r="72" fill="#f1b083"/>
+    <path d="M90 106c5-73 46-104 99-91 43 11 68 45 64 94-34-16-74-19-163-3Z" fill="#07123f"/>
+    <path d="M78 529c6-149 20-250 72-293h119c54 46 69 151 76 293H78Z" fill="url(#coat)" stroke="#d8e2f1" stroke-width="6"/>
+    <path d="M151 237l58 75 59-75" fill="#e8edff"/>
+    <path d="M151 237l58 75 59-75" fill="none" stroke="#102eb5" stroke-width="7" stroke-linejoin="round"/>
+    <path d="M142 334h134" stroke="#ff8500" stroke-width="12" stroke-linecap="round"/>
+    <rect x="118" y="371" width="182" height="110" rx="18" fill="#f7fbff" stroke="#d8e2f1" stroke-width="5"/>
+    <path d="M150 407h118M150 440h80" stroke="#102eb5" stroke-width="10" stroke-linecap="round"/>
+    <circle cx="321" cy="210" r="46" fill="#d6956f"/>
+    <path d="M286 533c3-97 15-166 48-196h64c34 31 44 101 48 196H286Z" fill="#102eb5"/>
+    <path d="M326 337l40 54 41-54" fill="none" stroke="#fff" stroke-width="7" stroke-linecap="round"/>
+    <circle cx="61" cy="230" r="40" fill="#d6956f"/>
+    <path d="M20 533c2-83 12-146 44-173h57c30 27 41 90 44 173H20Z" fill="#ff8500"/>
+    <path d="M70 361l22 40 24-40" fill="none" stroke="#fff" stroke-width="7" stroke-linecap="round"/>
+  </g>
+</svg>
